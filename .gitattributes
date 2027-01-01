@@ -1,0 +1,3 @@
+*.sh text eol=lf
+# Bundled Boost headers: not this project's code.
+include/** linguist-vendored
